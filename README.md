@@ -1,3 +1,3 @@
-# lab-15-personal-site
+# jasonbirchfield
 Personal website
-https://jbirch2002.github.io/lab-15-personal-site/
+https://jbirch2002.github.io/jasonbirchfield/
